@@ -1,0 +1,208 @@
+/*
+    Custom Styles for the Portfolio Template
+*/
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* --- Section Formatting --- */
+.page-section {
+    padding: 8rem 0;
+}
+.section-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #343a40; /* Dark text */
+}
+.section-subheading {
+    font-size: 1rem;
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 4rem;
+    color: #6c757d; /* Muted text */
+}
+
+/* --- Navigation Bar --- */
+#mainNav {
+    background-color: #212529; /* Dark background */
+    transition: background-color 0.3s ease;
+}
+#mainNav .navbar-brand {
+    color: #ffc800; /* Primary color for brand */
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+#mainNav .navbar-nav .nav-item .nav-link {
+    font-size: 0.95rem;
+    color: #fff;
+    padding: 0.75em 0.8em;
+}
+#mainNav .navbar-nav .nav-item .nav-link:hover {
+    color: #ffc800; /* Primary color on hover */
+}
+
+/* --- Header (Masthead/Hero) --- */
+.masthead {
+    padding-top: 10.5rem;
+    padding-bottom: 6rem;
+    text-align: center;
+    color: #fff;
+    background-image: url('header-bg.jpg'); /* Replace with your background image */
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center center;
+    background-size: cover;
+    background-color: #343a40; /* Fallback color */
+}
+.masthead .masthead-subheading {
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1.5rem;
+    margin-bottom: 25px;
+}
+.masthead .masthead-heading {
+    font-size: 3.25rem;
+    font-weight: 700;
+    line-height: 3.25rem;
+    margin-bottom: 2rem;
+}
+@media (min-width: 992px) {
+    .masthead {
+        padding-top: 17rem;
+        padding-bottom: 12.5rem;
+    }
+    .masthead .masthead-subheading {
+        font-size: 2.25rem;
+        font-style: italic;
+        line-height: 2.25rem;
+        margin-bottom: 2rem;
+    }
+    .masthead .masthead-heading {
+        font-size: 4.5rem;
+        font-weight: 700;
+        line-height: 4.5rem;
+        margin-bottom: 4rem;
+    }
+}
+
+/* --- About Section --- */
+.about-img {
+    max-width: 300px;
+    height: auto;
+    border: 0.5rem solid #ced4da; /* Light border around image */
+}
+@media (max-width: 991.98px) {
+    .about-img {
+        margin: 0 auto 2rem;
+        display: block;
+    }
+}
+
+/* --- Skills Section (Badges) --- */
+.skill-badge {
+    display: inline-block;
+    padding: 0.75em 1.25em;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    background-color: #e9ecef; /* Light background */
+    color: #343a40; /* Dark text */
+    border: 1px solid #ced4da;
+    transition: background-color 0.2s;
+}
+.skill-badge:hover {
+    background-color: #ffc800; /* Primary color on hover */
+    color: #212529;
+    border-color: #ffc800;
+}
+
+/* --- Portfolio Section --- */
+.portfolio-item {
+    max-width: 25rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+.portfolio-item .portfolio-link {
+    position: relative;
+    display: block;
+    margin: 0 auto;
+}
+.portfolio-item .portfolio-link .portfolio-hover {
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 200, 0, 0.9); /* Primary color overlay */
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity ease-in-out 0.25s;
+}
+.portfolio-item .portfolio-link .portfolio-hover:hover {
+    opacity: 1;
+}
+.portfolio-item .portfolio-link .portfolio-hover .portfolio-hover-content {
+    font-size: 1.25rem;
+    color: white;
+}
+.portfolio-item .portfolio-caption {
+    padding: 1.5rem;
+    text-align: center;
+    background-color: white;
+}
+.portfolio-item .portfolio-caption .portfolio-caption-heading {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+.portfolio-item .portfolio-caption .portfolio-caption-subheading {
+    font-style: italic;
+}
+
+/* --- Contact Section --- */
+#contact {
+    background-color: #212529; /* Dark background */
+    background-image: url('map-bg.png'); /* Optional: a subtle map/texture background */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#contact .section-subheading {
+    color: rgba(255, 255, 255, 0.5);
+}
+.social-icons a:hover i {
+    color: #ffc800 !important; /* Primary color for social icons on hover */
+    transition: color 0.2s;
+}
+
+/* --- Bootstrap Overrides/Customizations --- */
+
+/* Primary Button Style */
+.btn-primary {
+    color: #212529; /* Dark text for primary button */
+    background-color: #ffc800; /* Yellow primary color */
+    border-color: #ffc800;
+}
+.btn-primary:hover {
+    background-color: #fca600; /* Slightly darker yellow on hover */
+    border-color: #fca600;
+}
+.btn-xl {
+    padding: 1.25rem 2.5rem;
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+/* Ensure images fit nicely */
+.img-fluid {
+    width: 100%;
+    height: auto;
+}
